@@ -1,4 +1,4 @@
-# Folio - Deliverable 4
+# Folio - Deliverable 6
 
 **Eduvos · Midrand Campus · ITMDA3-34 · Group 9**
 
@@ -9,7 +9,7 @@ Folio brings financial documents, source-linked AI assistance, study material an
 | Item | Open or download |
 | --- | --- |
 | **Primary demonstration video** | [Folio-Demonstration.mp4](Folio-Demonstration.mp4) |
-| **Submission PDF for myLMS** | [Folio-Deliverable-4-Submission.pdf](Folio-Deliverable-4-Submission.pdf) |
+| **Submission PDF for myLMS** | [Folio-Deliverable-6-Submission.pdf](Folio-Deliverable-6-Submission.pdf) |
 | Current source code | [Folio-Source-Code.zip](Folio-Source-Code.zip) |
 | User manual | [Folio-User-Manual.pdf](Folio-User-Manual.pdf) |
 | Application screenshots | [Browse screenshots](screenshots/) |
